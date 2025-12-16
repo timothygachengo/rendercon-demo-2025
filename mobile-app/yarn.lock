@@ -1105,13 +1105,20 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@better-auth/core@npm:1.3.24":
-  version: 1.3.24
-  resolution: "@better-auth/core@npm:1.3.24"
+"@better-auth/core@npm:1.4.7":
+  version: 1.4.7
+  resolution: "@better-auth/core@npm:1.4.7"
   dependencies:
-    better-call: 1.0.19
-    zod: ^4.1.5
-  checksum: 01539a6c975f98c5eb7a6f1642e0083812d587d72a145c084c077ae59f4b47ec41575c126026e205229037675f8089b79de6c4d6875b25023599ad6b1156944e
+    "@standard-schema/spec": ^1.0.0
+    zod: ^4.1.12
+  peerDependencies:
+    "@better-auth/utils": 0.3.0
+    "@better-fetch/fetch": 1.1.21
+    better-call: 1.1.5
+    jose: ^6.1.0
+    kysely: ^0.28.5
+    nanostores: ^1.0.1
+  checksum: c179ce2d41ad9e124edf99768d4aec7e8301a5c8a456f810862523bbd84d82299a9314ef2ec0cba2803bab17fe354d8a9d6d32b42d0c821123edc0892af97058
   languageName: node
   linkType: hard
 
@@ -1132,10 +1139,29 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@better-auth/telemetry@npm:1.4.7":
+  version: 1.4.7
+  resolution: "@better-auth/telemetry@npm:1.4.7"
+  dependencies:
+    "@better-auth/utils": 0.3.0
+    "@better-fetch/fetch": 1.1.21
+  peerDependencies:
+    "@better-auth/core": 1.4.7
+  checksum: c8f2f48d51ba19d7b93ca5645341dcf60715188c51d4503ac87aebb7b9ca5da1e4eb36c396cf0f930f8aaf2bb1a0f0c2f3646240f23b3ae1ec3290b93ca58467
+  languageName: node
+  linkType: hard
+
 "@better-auth/utils@npm:0.3.0, @better-auth/utils@npm:^0.3.0":
   version: 0.3.0
   resolution: "@better-auth/utils@npm:0.3.0"
   checksum: 5fa20a4cfdad0536889ea5f5f205bf78b46fa178c2d6e82441d747f6be1fce7d22fe748f7962b7b30166d77030207fd6d2e8b1feb2b6b65ac8be31ff4dce4424
+  languageName: node
+  linkType: hard
+
+"@better-fetch/fetch@npm:1.1.21":
+  version: 1.1.21
+  resolution: "@better-fetch/fetch@npm:1.1.21"
+  checksum: 04c45c1c614b8772409f286dfa6bde69f548cac0abc1ec8cfde7d3c1987de13c0b606245e80cdea72b79e77a4075ac7a04ca6b39589aa12cdb447a3e60d2690c
   languageName: node
   linkType: hard
 
@@ -2149,13 +2175,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@hexagon/base64@npm:^1.1.27":
-  version: 1.1.28
-  resolution: "@hexagon/base64@npm:1.1.28"
-  checksum: b2c99863ec1401c61cf127603928c4194ecc434728b1522c3a892ff2adacb4aca853f5770628e5305d7f360a518f68740073a289706220ad7711c3b4b0a19f66
-  languageName: node
-  linkType: hard
-
 "@hookform/resolvers@npm:^5.2.2":
   version: 5.2.2
   resolution: "@hookform/resolvers@npm:5.2.2"
@@ -2352,13 +2371,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@levischuck/tiny-cbor@npm:^0.2.2":
-  version: 0.2.11
-  resolution: "@levischuck/tiny-cbor@npm:0.2.11"
-  checksum: d5df99f7ad518eddfab387fd99807aacf6056d955eb13727907a05c05ddb36c92e6bcbee4d68608f8568ed7634ce7ca192e3c60795925de90ca4fd0d781b1e21
-  languageName: node
-  linkType: hard
-
 "@noble/ciphers@npm:^2.0.0":
   version: 2.0.1
   resolution: "@noble/ciphers@npm:2.0.1"
@@ -2392,162 +2404,6 @@ __metadata:
   dependencies:
     semver: ^7.3.5
   checksum: 68951c589e9a4328698a35fd82fe71909a257d6f2ede0434d236fa55634f0fbcad9bb8755553ce5849bd25ee6f019f4d435921ac715c853582c4a7f5983c8d4a
-  languageName: node
-  linkType: hard
-
-"@peculiar/asn1-android@npm:^2.3.10":
-  version: 2.5.0
-  resolution: "@peculiar/asn1-android@npm:2.5.0"
-  dependencies:
-    "@peculiar/asn1-schema": ^2.5.0
-    asn1js: ^3.0.6
-    tslib: ^2.8.1
-  checksum: 00bfaf2bfdc87b3ba60c0fddb433ae80513ef8ff3ef74725df3d7135bd8c3ee34400dfc12070e19dd69e7527dd5d4fc6f621b5d22c99b1e3d2c158fb3f529b63
-  languageName: node
-  linkType: hard
-
-"@peculiar/asn1-cms@npm:^2.5.0":
-  version: 2.5.0
-  resolution: "@peculiar/asn1-cms@npm:2.5.0"
-  dependencies:
-    "@peculiar/asn1-schema": ^2.5.0
-    "@peculiar/asn1-x509": ^2.5.0
-    "@peculiar/asn1-x509-attr": ^2.5.0
-    asn1js: ^3.0.6
-    tslib: ^2.8.1
-  checksum: 76eea5505fd06a429754f6b3873b72357070e1b12e0268f316ff1296859f739994e29c511ac43c92901c8d1525e72f2ec337e672966f80164bfb7d4198886dd2
-  languageName: node
-  linkType: hard
-
-"@peculiar/asn1-csr@npm:^2.5.0":
-  version: 2.5.0
-  resolution: "@peculiar/asn1-csr@npm:2.5.0"
-  dependencies:
-    "@peculiar/asn1-schema": ^2.5.0
-    "@peculiar/asn1-x509": ^2.5.0
-    asn1js: ^3.0.6
-    tslib: ^2.8.1
-  checksum: 523b1f3c123b792f78db5a4385595116a69054b6b07111134fbcfe0861964ab9a6a108c33e63c62cc16ea2084dd2f3ae7448e53da12afb277148013f84c5833c
-  languageName: node
-  linkType: hard
-
-"@peculiar/asn1-ecc@npm:^2.3.8, @peculiar/asn1-ecc@npm:^2.5.0":
-  version: 2.5.0
-  resolution: "@peculiar/asn1-ecc@npm:2.5.0"
-  dependencies:
-    "@peculiar/asn1-schema": ^2.5.0
-    "@peculiar/asn1-x509": ^2.5.0
-    asn1js: ^3.0.6
-    tslib: ^2.8.1
-  checksum: e68203c576aa94e1e0519564825ebd8982619abe065c71011e66b4fa8d85208735fcf1234a00b58f63b5ab578503da25cf3be1f5714035ede68c2b5ba61db05c
-  languageName: node
-  linkType: hard
-
-"@peculiar/asn1-pfx@npm:^2.5.0":
-  version: 2.5.0
-  resolution: "@peculiar/asn1-pfx@npm:2.5.0"
-  dependencies:
-    "@peculiar/asn1-cms": ^2.5.0
-    "@peculiar/asn1-pkcs8": ^2.5.0
-    "@peculiar/asn1-rsa": ^2.5.0
-    "@peculiar/asn1-schema": ^2.5.0
-    asn1js: ^3.0.6
-    tslib: ^2.8.1
-  checksum: f8b2d9116fe36a3e6dd46ec51fb81a3b71313a5bb48260b9e012c3ff77f951138f82b5cab973cbc8a8d20c393d623ee3f6e2c07b324057bb7e025cb2ff0cf81f
-  languageName: node
-  linkType: hard
-
-"@peculiar/asn1-pkcs8@npm:^2.5.0":
-  version: 2.5.0
-  resolution: "@peculiar/asn1-pkcs8@npm:2.5.0"
-  dependencies:
-    "@peculiar/asn1-schema": ^2.5.0
-    "@peculiar/asn1-x509": ^2.5.0
-    asn1js: ^3.0.6
-    tslib: ^2.8.1
-  checksum: a8dad4a216be861000e6233009ef271991d093cc31743101de75d0d124d9873c82697464d65340cdfd4b95066ac9122b209324399d44c191d2b9618c470fea06
-  languageName: node
-  linkType: hard
-
-"@peculiar/asn1-pkcs9@npm:^2.5.0":
-  version: 2.5.0
-  resolution: "@peculiar/asn1-pkcs9@npm:2.5.0"
-  dependencies:
-    "@peculiar/asn1-cms": ^2.5.0
-    "@peculiar/asn1-pfx": ^2.5.0
-    "@peculiar/asn1-pkcs8": ^2.5.0
-    "@peculiar/asn1-schema": ^2.5.0
-    "@peculiar/asn1-x509": ^2.5.0
-    "@peculiar/asn1-x509-attr": ^2.5.0
-    asn1js: ^3.0.6
-    tslib: ^2.8.1
-  checksum: 6d79272d6c4d2f2c04a8b7326f9c56ce74db83705107ec4cebb0b561835aabb3600639a5c8cf0168a2cc39deeb1555d2c4e2e31bd6fdd49868af789f549475a2
-  languageName: node
-  linkType: hard
-
-"@peculiar/asn1-rsa@npm:^2.3.8, @peculiar/asn1-rsa@npm:^2.5.0":
-  version: 2.5.0
-  resolution: "@peculiar/asn1-rsa@npm:2.5.0"
-  dependencies:
-    "@peculiar/asn1-schema": ^2.5.0
-    "@peculiar/asn1-x509": ^2.5.0
-    asn1js: ^3.0.6
-    tslib: ^2.8.1
-  checksum: 1ea7fcd8fae4c30ad0fd64fb2b8ff7b53c68a595c6b0945563670a6b329d788fc370741f83bee5e7ab88b120d495cc4bf9bf119326471a09d046bb1b4f9903a3
-  languageName: node
-  linkType: hard
-
-"@peculiar/asn1-schema@npm:^2.3.8, @peculiar/asn1-schema@npm:^2.5.0":
-  version: 2.5.0
-  resolution: "@peculiar/asn1-schema@npm:2.5.0"
-  dependencies:
-    asn1js: ^3.0.6
-    pvtsutils: ^1.3.6
-    tslib: ^2.8.1
-  checksum: afa900ed07e4bad4003a8452d35114c01084021dac6d089777ae200b1e1f6534695e2d95a75c9d0b53841499e130a52548965305e5aad2ba5ec1b8305a00a3b5
-  languageName: node
-  linkType: hard
-
-"@peculiar/asn1-x509-attr@npm:^2.5.0":
-  version: 2.5.0
-  resolution: "@peculiar/asn1-x509-attr@npm:2.5.0"
-  dependencies:
-    "@peculiar/asn1-schema": ^2.5.0
-    "@peculiar/asn1-x509": ^2.5.0
-    asn1js: ^3.0.6
-    tslib: ^2.8.1
-  checksum: e2f101e5cf09e58b43bd0f83b6b748e834fa6b0e40576ca322284f63ed0a8e146ec815bcd2cb884c9fa695d1f9acc2f9e97f8c9b84dca04184dd3b0e39d20fdb
-  languageName: node
-  linkType: hard
-
-"@peculiar/asn1-x509@npm:^2.3.8, @peculiar/asn1-x509@npm:^2.5.0":
-  version: 2.5.0
-  resolution: "@peculiar/asn1-x509@npm:2.5.0"
-  dependencies:
-    "@peculiar/asn1-schema": ^2.5.0
-    asn1js: ^3.0.6
-    pvtsutils: ^1.3.6
-    tslib: ^2.8.1
-  checksum: 098c5560968d60b826cb388551e426aaff5f39d5da2a53a6fb0babe97dae17d6a3e47bbb8ce0705c771d1d1f1f27860b6fd618270cc120fd5bbbba815ad76053
-  languageName: node
-  linkType: hard
-
-"@peculiar/x509@npm:^1.13.0":
-  version: 1.14.0
-  resolution: "@peculiar/x509@npm:1.14.0"
-  dependencies:
-    "@peculiar/asn1-cms": ^2.5.0
-    "@peculiar/asn1-csr": ^2.5.0
-    "@peculiar/asn1-ecc": ^2.5.0
-    "@peculiar/asn1-pkcs9": ^2.5.0
-    "@peculiar/asn1-rsa": ^2.5.0
-    "@peculiar/asn1-schema": ^2.5.0
-    "@peculiar/asn1-x509": ^2.5.0
-    pvtsutils: ^1.3.6
-    reflect-metadata: ^0.2.2
-    tslib: ^2.8.1
-    tsyringe: ^4.10.0
-  checksum: c05dd1c13fefc1d6283766f2f254a366f113072774a7a1c9954f1a49c22d65b54871fcea32b0ca112231e2a5e784059d325820b475a2706bbec98581651e125f
   languageName: node
   linkType: hard
 
@@ -3339,26 +3195,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@simplewebauthn/browser@npm:^13.1.2, @simplewebauthn/browser@npm:^13.2.0":
+"@simplewebauthn/browser@npm:^13.2.0":
   version: 13.2.0
   resolution: "@simplewebauthn/browser@npm:13.2.0"
   checksum: 48099e0e72d558b3aa7427c90858139686fc50dbffc9bdbc320da9de8e1f9ded0dd1e17f74c9d291c486b33c0ba2507a7642dd10c04eb6697a427c7e27a33546
-  languageName: node
-  linkType: hard
-
-"@simplewebauthn/server@npm:^13.1.2":
-  version: 13.2.1
-  resolution: "@simplewebauthn/server@npm:13.2.1"
-  dependencies:
-    "@hexagon/base64": ^1.1.27
-    "@levischuck/tiny-cbor": ^0.2.2
-    "@peculiar/asn1-android": ^2.3.10
-    "@peculiar/asn1-ecc": ^2.3.8
-    "@peculiar/asn1-rsa": ^2.3.8
-    "@peculiar/asn1-schema": ^2.3.8
-    "@peculiar/asn1-x509": ^2.3.8
-    "@peculiar/x509": ^1.13.0
-  checksum: dcfe1c08ee8c6b3abbd994595f2660d96876b590f3cd66bd7a0cfd9a4d9399ebb6789fea7bac5fedca6860d20786a26cf2c02d54ad1e8c7f1e29f15d143e1853
   languageName: node
   linkType: hard
 
@@ -3384,6 +3224,13 @@ __metadata:
   dependencies:
     "@sinonjs/commons": ^3.0.0
   checksum: 614d30cb4d5201550c940945d44c9e0b6d64a888ff2cd5b357f95ad6721070d6b8839cd10e15b76bf5e14af0bcc1d8f9ec00d49a46318f1f669a4bec1d7f3148
+  languageName: node
+  linkType: hard
+
+"@standard-schema/spec@npm:^1.0.0":
+  version: 1.1.0
+  resolution: "@standard-schema/spec@npm:1.1.0"
+  checksum: 6245ebef5e698bb04752a22e996a7cc40406a404d9f68a9d4e1a7a10f2422da287247508e7b495a2f32bb38f3d57b4daf2c9ab4bf22d9bca13e20a3dc5ec575e
   languageName: node
   linkType: hard
 
@@ -3725,17 +3572,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"asn1js@npm:^3.0.6":
-  version: 3.0.6
-  resolution: "asn1js@npm:3.0.6"
-  dependencies:
-    pvtsutils: ^1.3.6
-    pvutils: ^1.1.3
-    tslib: ^2.8.1
-  checksum: 2b43a4c7964183cc2c6b45d7f757eeeb93d2c60e89250dae2826250580e2049a43a795af6ab6d8eb6cbb13c8f51674a430923b2981313c64503b7159e378b477
-  languageName: node
-  linkType: hard
-
 "async-limiter@npm:~1.0.0":
   version: 1.0.1
   resolution: "async-limiter@npm:1.0.1"
@@ -3954,29 +3790,65 @@ __metadata:
   languageName: node
   linkType: hard
 
-"better-auth@npm:^1.3.24":
-  version: 1.3.24
-  resolution: "better-auth@npm:1.3.24"
+"better-auth@npm:^1.4.5":
+  version: 1.4.7
+  resolution: "better-auth@npm:1.4.7"
   dependencies:
-    "@better-auth/core": 1.3.24
+    "@better-auth/core": 1.4.7
+    "@better-auth/telemetry": 1.4.7
     "@better-auth/utils": 0.3.0
-    "@better-fetch/fetch": ^1.1.18
+    "@better-fetch/fetch": 1.1.21
     "@noble/ciphers": ^2.0.0
     "@noble/hashes": ^2.0.0
-    "@simplewebauthn/browser": ^13.1.2
-    "@simplewebauthn/server": ^13.1.2
-    better-call: 1.0.19
+    better-call: 1.1.5
     defu: ^6.1.4
     jose: ^6.1.0
     kysely: ^0.28.5
     nanostores: ^1.0.1
-    zod: ^4.1.5
+    zod: ^4.1.12
+  peerDependencies:
+    "@lynx-js/react": "*"
+    "@prisma/client": ^5.22.0
+    "@sveltejs/kit": ^2.0.0
+    "@tanstack/react-start": ^1.0.0
+    better-sqlite3: ^12.4.1
+    drizzle-kit: ^0.31.4
+    drizzle-orm: ^0.41.0
+    mongodb: ^6.18.0
+    mysql2: ^3.14.4
+    next: ^14.0.0 || ^15.0.0 || ^16.0.0
+    pg: ^8.16.3
+    prisma: ^5.22.0
+    react: ^18.0.0 || ^19.0.0
+    react-dom: ^18.0.0 || ^19.0.0
+    solid-js: ^1.0.0
+    svelte: ^4.0.0 || ^5.0.0
+    vitest: ^4.0.15
+    vue: ^3.0.0
   peerDependenciesMeta:
     "@lynx-js/react":
       optional: true
+    "@prisma/client":
+      optional: true
     "@sveltejs/kit":
       optional: true
+    "@tanstack/react-start":
+      optional: true
+    better-sqlite3:
+      optional: true
+    drizzle-kit:
+      optional: true
+    drizzle-orm:
+      optional: true
+    mongodb:
+      optional: true
+    mysql2:
+      optional: true
     next:
+      optional: true
+    pg:
+      optional: true
+    prisma:
       optional: true
     react:
       optional: true
@@ -3986,22 +3858,28 @@ __metadata:
       optional: true
     svelte:
       optional: true
+    vitest:
+      optional: true
     vue:
       optional: true
-  checksum: 654e11c0afcc3749ee8daf156296bd20285c2e7e0df8331b69ad12ecec50659ee67aba9900a4caf88d2dfb7d70b0eb631a1d4dfeb1c985d314200005c24489a5
+  checksum: 5047269c40cf2bb10fefa940693d07fe9f2b952543038ce5cffd56e3d3e506a682f82581d9d694190619f310ec284f15f58b6c1b99706368d7e74cc33200ea72
   languageName: node
   linkType: hard
 
-"better-call@npm:1.0.19":
-  version: 1.0.19
-  resolution: "better-call@npm:1.0.19"
+"better-call@npm:1.1.5":
+  version: 1.1.5
+  resolution: "better-call@npm:1.1.5"
   dependencies:
     "@better-auth/utils": ^0.3.0
     "@better-fetch/fetch": ^1.1.4
-    rou3: ^0.5.1
+    rou3: ^0.7.10
     set-cookie-parser: ^2.7.1
-    uncrypto: ^0.1.3
-  checksum: 2968119ea38609f36d475198857e45e1af4ad5e5cffe24f10df8673d47487486ae3fbc950d4962e14e9e75e12437d187bd430195e17cd1a9f6c493f46aef7d3b
+  peerDependencies:
+    zod: ^4.0.0
+  peerDependenciesMeta:
+    zod:
+      optional: true
+  checksum: a228ab6a1725c522d81d29b42aca281b8600679d9c2e9c16b3b66010e5fb5b0ce921972499e389ae99b627643cbcd32166deefdada7a3728da81d44a09bef45d
   languageName: node
   linkType: hard
 
@@ -7590,22 +7468,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"pvtsutils@npm:^1.3.6":
-  version: 1.3.6
-  resolution: "pvtsutils@npm:1.3.6"
-  dependencies:
-    tslib: ^2.8.1
-  checksum: 97b023b46d7b95bff004f8340efc465c1d995f35d7e97a2ef2e28d5e160f5ca47b48f42463b6be92b4341452a6b8c555feb2b1eb59ee90b97bd5d6fc86ffb186
-  languageName: node
-  linkType: hard
-
-"pvutils@npm:^1.1.3":
-  version: 1.1.3
-  resolution: "pvutils@npm:1.1.3"
-  checksum: 2ee26a9e5176c348977d6ec00d8ee80bff62f51743b1c5fe8abeeb4c5d29d9959cdfe0ce146707a9e6801bce88190fed3002d720b072dc87d031c692820b44c9
-  languageName: node
-  linkType: hard
-
 "qrcode-terminal@npm:0.11.0":
   version: 0.11.0
   resolution: "qrcode-terminal@npm:0.11.0"
@@ -7945,13 +7807,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"reflect-metadata@npm:^0.2.2":
-  version: 0.2.2
-  resolution: "reflect-metadata@npm:0.2.2"
-  checksum: a66c7b583e4efdd8f3c3124fbff33da2d0c86d8280617516308b32b2159af7a3698c961db3246387f56f6316b1d33a608f39bb2b49d813316dfc58f6d3bf3210
-  languageName: node
-  linkType: hard
-
 "regenerate-unicode-properties@npm:^10.2.2":
   version: 10.2.2
   resolution: "regenerate-unicode-properties@npm:10.2.2"
@@ -8020,7 +7875,7 @@ __metadata:
     "@react-navigation/native": ^7.1.8
     "@simplewebauthn/browser": ^13.2.0
     "@types/react": ~19.1.0
-    better-auth: ^1.3.24
+    better-auth: ^1.4.5
     expo: ~54.0.12
     expo-application: ~7.0.7
     expo-build-properties: ~1.0.9
@@ -8189,10 +8044,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"rou3@npm:^0.5.1":
-  version: 0.5.1
-  resolution: "rou3@npm:0.5.1"
-  checksum: 611bbe910fa403f9d64d11c12e79a09558e80613ca45b416a13406edb578156e7b337f511ec4a350cd93f3d3992d27ad0fb56621a7bb3872178b6db5ea190d6b
+"rou3@npm:^0.7.10":
+  version: 0.7.12
+  resolution: "rou3@npm:0.7.12"
+  checksum: adc26f00e064ab01be6fa9c62cf95390eb0fde34ca89ffeaacb4c3d24ab2e117f5b0f9e88a4c9e1fcec9f2e3a6afe339d222d7fbe4e6583323cdf842b79f752b
   languageName: node
   linkType: hard
 
@@ -8826,26 +8681,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tslib@npm:^1.9.3":
-  version: 1.14.1
-  resolution: "tslib@npm:1.14.1"
-  checksum: dbe628ef87f66691d5d2959b3e41b9ca0045c3ee3c7c7b906cc1e328b39f199bb1ad9e671c39025bd56122ac57dfbf7385a94843b1cc07c60a4db74795829acd
-  languageName: node
-  linkType: hard
-
-"tslib@npm:^2.0.0, tslib@npm:^2.1.0, tslib@npm:^2.8.1":
+"tslib@npm:^2.0.0, tslib@npm:^2.1.0":
   version: 2.8.1
   resolution: "tslib@npm:2.8.1"
   checksum: e4aba30e632b8c8902b47587fd13345e2827fa639e7c3121074d5ee0880723282411a8838f830b55100cbe4517672f84a2472667d355b81e8af165a55dc6203a
-  languageName: node
-  linkType: hard
-
-"tsyringe@npm:^4.10.0":
-  version: 4.10.0
-  resolution: "tsyringe@npm:4.10.0"
-  dependencies:
-    tslib: ^1.9.3
-  checksum: 61810b1bca8bd58911fe54fbb5a660a3d9349ce1b62b5bc33fea82bbd0dc6475b57aa1f4fd95007cf7dd2c9d05502525b65bd900941fc4b3de08f9c56751d5e9
   languageName: node
   linkType: hard
 
@@ -8905,13 +8744,6 @@ __metadata:
   bin:
     ua-parser-js: script/cli.js
   checksum: a57c258ea3a242ade7601460ddf9a7e990d8d8bffc15df2ca87057a81993ca19f5045432c744d07bf2d9f280665d84aebb08630c5af5bea3922fdbe8f6fe6cb0
-  languageName: node
-  linkType: hard
-
-"uncrypto@npm:^0.1.3":
-  version: 0.1.3
-  resolution: "uncrypto@npm:0.1.3"
-  checksum: 07160e08806dd6cea16bb96c3fd54cd70fc801e02fc3c6f86980144d15c9ebbd1c55587f7280a207b3af6cd34901c0d0b77ada5a02c2f7081a033a05acf409e2
   languageName: node
   linkType: hard
 
@@ -9425,5 +9257,12 @@ __metadata:
   version: 4.1.11
   resolution: "zod@npm:4.1.11"
   checksum: 022d59f85ebe054835fbcdc96a93c01479a64321104f846cb5644812c91e00d17ae3479f823956ec9b04e4351dd32841e1f12c567e81bc43f6e21ef5cc02ce3c
+  languageName: node
+  linkType: hard
+
+"zod@npm:^4.1.12":
+  version: 4.2.1
+  resolution: "zod@npm:4.2.1"
+  checksum: 7ef4a6507713fb62e7659513f18e75819a602269a9f252296054224ef121c7b94cbe9806e0d5a76ef070949e771eee5b8d9710c9954ee0743621c4f0cbc9d673
   languageName: node
   linkType: hard
